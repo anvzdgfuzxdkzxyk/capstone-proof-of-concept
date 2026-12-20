@@ -5,4 +5,4 @@ This is a simple test file for the capstone proof of concept. It has a very simp
 
 Currently the raspberry pi is simply running on my home network & uses caddy to serve the files locally.
 
-#### Version: 0.0
+#### Version: 1.0

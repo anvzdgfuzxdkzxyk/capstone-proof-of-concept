@@ -41,7 +41,7 @@ jobs:
           echo "$SSH_KEY" > ~/.ssh/id_ed25519
           chmod 600 ~/.ssh/id_ed25519
 
-          rsync -avz --delete \
+          rsync -rvz --delete \
             -e "ssh -o StrictHostKeyChecking=accept-new" \
             _site/ \
             "$PI_USER@$PI_HOST:/var/www/html/"
